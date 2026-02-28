@@ -7,6 +7,7 @@ No character is impossible to create, but some choices will make things MUCH eas
 * There is no health regeneration naturally - you will need to use choices (gear, gods, etc) to gain some.
 * Survival and immersion means more realism. Lockpicks aren't everywhere, you can't cure diseases by praying at any old shrine, and so on.
 * Skill trees tend to be built around the following types: offensive, defensive, supportive and utility.
+* Alchemy is not an easy gold and experience grind.
 
 ## Capabilities to build:
 * Armor Penetration
@@ -20,7 +21,7 @@ These can be built in many ways across the perk trees/choices within the game.
 
 ## But how do I _do_ that?!
 
-1. Race determines your major and minor skills - try to match at least 3-4 of them to your preferred playthrough. The boost from your race's natural skills means leaning into a build which works together to achieve what you want.
+1. [Race determines your major and minor skills](https://www.nexusmods.com/skyrimspecialedition/articles/6669) - try to match at least 3-4 of them to your preferred playthrough. The boost from your race's natural skills means leaning into a build which works together to achieve what you want.
 
  > This is because skill investment is limited. The general rule is focus on 3 major skills for investment, and 3-4 minor skills that you put a few ranks in to supplement your playstyle.
 
