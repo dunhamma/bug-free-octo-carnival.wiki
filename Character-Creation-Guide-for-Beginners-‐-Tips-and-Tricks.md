@@ -1,8 +1,8 @@
 If you've watched the video and are still wondering how to get started, here's some helpful tips to make sure you start off on your best foot!
 
-No character is impossible to create, but some choices will make things MUCH easier. 
+No character is impossible to create, but some choices will make things MUCH easier. Requiem is a complete redesign of the base gameplay, and as such, requires a bit of character decision making to help get through the low levels.
 
-## How does KoK impact what I want to play?
+## How does Requiem impact what I want to play?
 * No character can do it all. You are ultimately limited by your skill tree choices, and should plan accordingly.
 * There is no health regeneration naturally - you will need to use choices (gear, gods, etc) to gain some.
 * Survival and immersion means more realism. Lockpicks aren't everywhere, you can't cure diseases by praying at any old shrine, and so on.
